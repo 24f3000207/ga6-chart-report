@@ -1,0 +1,11 @@
+How to reproduce this report
+
+1. Open the GA6 exam page and go to Question 2, "The chart without a CSV".
+2. When a chart is available, open "your chart" and note the assignment ID and deadline shown.
+3. The chart shows daily revenue in whole US dollars for dates D01 to D12.
+4. Use the "Date range (zoom)" control to select each range in turn: D01-D04, D05-D08 and D09-D12.
+5. For every date, click its date button (or the point) and read the exact revenue shown in digits below the chart. Do not estimate from the axis.
+6. Cross-check each exact value against the height of its point on the axis, and read every value a second time.
+7. Write report.json as: {"assignment": "<assignment ID>", "values": {"D01": <number>, ..., "D12": <number>}} with whole-dollar numbers, no commas or currency symbols.
+8. Commit report.json together with README.md and this extract.txt to a public GitHub repository.
+9. Verify the public link to report.json loads, submit its permalink (with the full commit ID, not a branch name) in Question 2, click Check, fix any errors, then click Save.
